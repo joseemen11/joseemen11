@@ -1,77 +1,36 @@
-# Hi, I'm Jose Mendoza 👋
+# Jose Mendoza
 
-### Full-Stack Developer | Web & Mobile | Web3
+**Software Engineer**\
+Backend & Architecture · Applied AI · Full-Stack · Web3
 
-I'm a Software Developer focused on building full-stack web and mobile applications using **React, Next.js, React Native, Node.js, NestJS, and TypeScript**.
+La Paz, Bolivia · Open to full-time and contract roles in LATAM and with remote teams worldwide\
+Native Spanish · English B2
 
-My recent work includes production-oriented systems involving **blockchain, digital identity, Account Abstraction, Zero-Knowledge technologies, Verifiable Credentials, payment integrations, authentication, CI/CD, and automated testing**.
+[Portfolio](https://jose-mendoza-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/jose-mendoza-dev/) · [Contact](https://jose-mendoza-portfolio.vercel.app/en#contact)
 
-## 🛠️ Tech Stack
+![](assets/profile-banner.svg)
 
-### Frontend
-- React
-- Next.js
-- React Native / Expo
-- TypeScript
-- Redux / RTK Query
+I bring 3+ years of experience building backend, web, and mobile systems. My work spans product design, AI agents with controlled execution, and programmable payments.
 
-### Backend
-- Node.js
-- NestJS
-- REST APIs
-- PostgreSQL
-- MongoDB
+## Selected work
 
-### Web3
-- EVM / Base
-- Account Abstraction
-- Smart Accounts
-- Polygon ID / iden3
-- Zero-Knowledge Proofs
-- Verifiable Credentials
-- IPFS
+- **[YUPPI](https://jose-mendoza-portfolio.vercel.app/en/projects/yuppi)** · Founder & Technical Lead · Sep 2026–Present. I lead product development, backend architecture, and security for enterprise agents that handle text and audio requests with tenant isolation, authorized tool execution, and human approval.
+- **[TilcAI](https://jose-mendoza-portfolio.vercel.app/en/projects/tilcai)** · Technical Lead & Software Engineer · Sep 2026–Present. I co-designed and helped build cross-chain USDC payment infrastructure. The team documented an Avalanche-to-Stellar mainnet settlement via Circle CCTP V2. SDK, MCP, and authorization components are at different stages of integration.
+- **[Tu Voto Decide](https://jose-mendoza-portfolio.vercel.app/en/projects/blockchain-electoral-platform)** · Full-Stack Developer, Software Blockchain SRL. I designed the UX/UI and built the complete Figma prototype, contributed to web, mobile, and backend workflows for institutional identity and QR payments, and integrated Gemini for structured extraction from electoral records.
+- **[Wira Wallet](https://jose-mendoza-portfolio.vercel.app/en/projects/wira-wallet)** · Full-Stack Developer, Software Blockchain SRL. I contributed to React Native onboarding, NestJS/GraphQL integration, and the initial implementation of smart accounts and guardian recovery. I also worked on Polygon ID and Gemini OCR for mobile identity.
 
-### Testing & DevOps
-- Jest
-- Vitest
-- Cypress
-- Docker
-- GitHub Actions
-- CI/CD
+More in the [project catalog](https://jose-mendoza-portfolio.vercel.app/en/projects), including Potosí (investment workflows) and e-commerce (web, backend, and authentication).
 
-## 🚀 Selected Work
+## Engineering focus
 
-### 🗳️ Blockchain Electoral Platform
+- **Backend & architecture** · Node.js, NestJS, REST/GraphQL, PostgreSQL/Drizzle, Redis/ElastiCache, RBAC/RLS, and transactional workflows with idempotency and inbox/outbox workers.
+- **Applied AI** · Provider-independent LLM integrations with OpenAI and Gemini APIs, tool calling, MCP, structured outputs, OCR, audio processing, and human-in-the-loop workflows.
+- **Full-stack, mobile & design** · TypeScript, React, Next.js, React Native/Expo, Figma, and UX/UI prototyping.
+- **Web3 & fintech** · Stellar/Soroban, EVM, Solidity, Account Abstraction, ZK, Circle CCTP, and x402.
+- **Quality & delivery** · Jest, Vitest, Cypress, Maestro, Docker, and CI/CD. I use Codex and Claude for engineering with human review and tests.
 
-Full-stack web and mobile platform for institutional election management and digitally verifiable voting workflows.
+## Experience, community & education
 
-Worked across:
+Previously built identity and payment workflows and mentored two developers at **Software Blockchain SRL** (2024–2026), built React interfaces at **Noxun SRL** (2024), and developed academic management software at **Instituto Tecnológico Padre Sebastián Obermaier** (2023–2024).
 
-- Next.js administrative applications
-- React Native mobile application
-- NestJS backend services
-- Multi-tenant institutional workflows
-- Digital identity and wallet integrations
-- Mobile blockchain authorization flows
-- Account Abstraction / UserOperations
-- QR payment integration
-- Automated transaction reconciliation
-- Zero-Knowledge and Verifiable Credential integrations
-- Automated testing with Jest, Vitest and Cypress
-
-### 🔐 Smart Accounts & Account Recovery
-
-Backend development involving **Smart Accounts, Account Abstraction and guardian-based recovery mechanisms**.
-
-### 🪪 Decentralized Identity
-
-Worked with decentralized identity infrastructure using **Polygon ID / iden3, DIDs, Verifiable Credentials, Merkle Tree Proofs and Zero-Knowledge technologies**, including integration work with Base.
-
-### 💰 Crypto & Fintech Applications
-
-Worked on web, backend and mobile functionality involving **crypto assets, wallets, investment workflows, authentication, QR-based payments and withdrawals**.
-
-## 📫 Connect with me
-
-- GitHub: [github.com/joseemen11](https://github.com/joseemen11)
-- LinkedIn: [linkedin.com/in/jose-mendoza-dev](https://www.linkedin.com/in/jose-mendoza-dev/)
+**Stellar Ambassador** (BAF × Stellar, Bolivia) since October 2026 and **Stellar Elite Bolivia** participant. Master’s studies in **Data Science and Intelligent Technologies** at UTO (thesis in progress). Completed **Computer Science** coursework at UMSA with a Systems Engineering emphasis.
